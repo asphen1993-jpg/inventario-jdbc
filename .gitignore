@@ -1,0 +1,11 @@
+# Archivos generados por Maven y compilación
+target/
+*.class
+
+# Configuración de IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
